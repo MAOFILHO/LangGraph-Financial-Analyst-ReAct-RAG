@@ -217,48 +217,44 @@ injected rather than relying on a global.
 
 ## Screenshots
 
-<img width="1284" height="768" alt="Screenshot 2026-06-05 at 12 08 24 PM" src="https://github.com/user-attachments/assets/878edd5e-1e12-462e-9410-f193c125cf33" />
+Captured from a full `python main.py` run (all 4 queries). The images live in
+[`docs/screenshots/`](docs/screenshots/), so they are versioned with the code.
 
-<img width="100%" height="1" alt="" src="https://github.com/user-attachments/assets/f2af28ee-a373-4488-89e5-2b84d5da9620" />
-<br><br>
-<img width="1304" height="778" alt="Screenshot 2026-06-05 at 10 05 39 AM" src="https://github.com/user-attachments/assets/4da2bedd-e3ca-457f-a19c-759047e7e927" />
+**1. Startup: API keys, SQLite database and clients**
+![Startup](docs/screenshots/01_startup_keys_database_clients.png)
 
-<img width="100%" height="1" alt="" src="https://github.com/user-attachments/assets/f2af28ee-a373-4488-89e5-2b84d5da9620" />
-<br><br>
-<img width="1042" height="710" alt="Screenshot 2026-06-05 at 10 04 24 AM" src="https://github.com/user-attachments/assets/0dd0064e-7be8-4cd4-8438-30e2ad3b8d62" />
+**2. PDF loading, FAISS vector store, RAG smoke test and agent ready**
+![RAG vector store](docs/screenshots/02_rag_vectorstore_and_agent_ready.png)
 
-<img width="100%" height="1" alt="" src="https://github.com/user-attachments/assets/f2af28ee-a373-4488-89e5-2b84d5da9620" />
-<br><br>
-<img width="1068" height="711" alt="Screenshot 2026-06-05 at 10 06 29 AM" src="https://github.com/user-attachments/assets/543db022-6180-4e29-9efd-b0b20469a8b7" />
+**3. Query 1: quarterly briefing for CLT-001**
+![Query 1 response](docs/screenshots/03_query1_client_briefing_response.png)
 
-<img width="100%" height="1" alt="" src="https://github.com/user-attachments/assets/f2af28ee-a373-4488-89e5-2b84d5da9620" />
-<br><br>
-<img width="1071" height="710" alt="Screenshot 2026-06-05 at 10 07 32 AM" src="https://github.com/user-attachments/assets/5ba862ed-10d4-4133-ab7f-2f060fa4c94b" />
+**4. Query 1: recommendations and tools used**
+![Query 1 recommendations](docs/screenshots/04_query1_recommendations_and_tools.png)
 
-<img width="100%" height="1" alt="" src="https://github.com/user-attachments/assets/f2af28ee-a373-4488-89e5-2b84d5da9620" />
-<br><br>
-<img width="1341" height="426" alt="Screenshot 2026-06-05 at 10 09 39 AM" src="https://github.com/user-attachments/assets/c6c7feee-8422-48c8-ac86-1fad5a23d3fe" />
+**5. Query 1: ReAct trace (start)**
+![Query 1 trace start](docs/screenshots/05_query1_react_trace_start.png)
 
-<img width="100%" height="1" alt="" src="https://github.com/user-attachments/assets/f2af28ee-a373-4488-89e5-2b84d5da9620" />
-<br><br>
-<img width="1306" height="535" alt="Screenshot 2026-06-05 at 12 11 37 PM" src="https://github.com/user-attachments/assets/509f9f80-d3f1-455d-82ee-ec535303478e" />
+**6. Query 1: ReAct trace (end)**
+![Query 1 trace end](docs/screenshots/06_query1_react_trace_end.png)
 
-<img width="100%" height="1" alt="" src="https://github.com/user-attachments/assets/f2af28ee-a373-4488-89e5-2b84d5da9620" />
-<br><br>
-<img width="1068" height="685" alt="Screenshot 2026-06-05 at 10 10 20 AM" src="https://github.com/user-attachments/assets/8c0ebe86-fc45-4288-8b68-229a45079950" />
+**7. Query 2: IT sector comparison, CLT-001 vs CLT-002**
+![Query 2 response](docs/screenshots/07_query2_it_sector_comparison.png)
 
-<img width="100%" height="1" alt="" src="https://github.com/user-attachments/assets/f2af28ee-a373-4488-89e5-2b84d5da9620" />
-<br><br>
-<img width="1076" height="714" alt="Screenshot 2026-06-05 at 10 10 49 AM" src="https://github.com/user-attachments/assets/d82a3dac-047a-42f6-b1e2-ae54b98a0bfc" />
+**8. Query 2: recommendations and tools used**
+![Query 2 recommendations](docs/screenshots/08_query2_recommendations_and_tools.png)
 
-<img width="100%" height="1" alt="" src="https://github.com/user-attachments/assets/f2af28ee-a373-4488-89e5-2b84d5da9620" />
-<br><br>
-<img width="1063" height="699" alt="Screenshot 2026-06-05 at 10 12 13 AM" src="https://github.com/user-attachments/assets/6ff5a3fc-37cd-4b60-b5d1-31ca75d5f86b" />
+**9. Query 3: concentration policy check for CLT-003**
+![Query 3 response](docs/screenshots/09_query3_concentration_policy_check.png)
 
-<img width="100%" height="1" alt="" src="https://github.com/user-attachments/assets/f2af28ee-a373-4488-89e5-2b84d5da9620" />
-<br><br>
-<img width="1070" height="711" alt="Screenshot 2026-06-05 at 10 12 41 AM" src="https://github.com/user-attachments/assets/fe273295-a1a5-4ef7-aa36-2e56efc9094e" />
+**10. Query 4: RBI policy web search and sector outlook for CLT-005**
+![Query 4 response](docs/screenshots/10_query4_rbi_web_search_outlook.png)
 
+**11. Query 4: recommendations and tools used**
+![Query 4 recommendations](docs/screenshots/11_query4_recommendations_and_tools.png)
+
+**12. Tool usage summary across all queries**
+![Tool usage summary](docs/screenshots/12_tool_usage_summary.png)
 
 ## Author
 
